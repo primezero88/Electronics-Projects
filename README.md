@@ -1,0 +1,1 @@
+A collection of practical electronics and embedded systems projects involving 555 timers, digital ICs, alarm circuits, LED control, and basic automation, designed and simulated using Proteus and implemented through hands-on prototyping.
